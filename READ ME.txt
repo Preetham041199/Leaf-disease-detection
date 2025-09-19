@@ -1,0 +1,18 @@
+PART-1
+The code is present in the CODE folder
+
+
+PART-2
+The final report is present in the REPORT folder
+
+
+PART-3
+The video recording is present in the VIDEO folder
+
+
+------------
+I have also added the code script for this project, which I have given demo on you can directly 
+run that file directly cell by cell.
+
+NOTE that you have installed the required packages as mentioned in the requirements.txt and have the mentioned technical aspects when you run the code.
+------------

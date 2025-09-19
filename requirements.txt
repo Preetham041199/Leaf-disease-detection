@@ -1,0 +1,8 @@
+Python version: 3.10.12 
+NumPy version: 1.23.5
+Pandas version: 1.5.3
+TensorFlow version: 2.15.0
+Keras version: 2.15.0
+scikit-learn version: 1.2.2
+V100 GPU or more
+8GB or above RAM
